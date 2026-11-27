@@ -50,17 +50,17 @@
     "imagen": "http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s107455_dark_360w_270h.png"
   },
   {
-    "id": "foxsports",
+    "id": "fox1ar",
     "nombre": "Fox Sports",
     "imagen": "https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMTc3X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png"
   },
   {
-    "id": "foxsports2",
+    "id": "fox2ar",
     "nombre": "Fox Sports 2",
     "imagen": "https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMzM1X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png"
   },
   {
-    "id": "foxsports3",
+    "id": "fox3ar",
     "nombre": "Fox Sports 3",
     "imagen": "https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMzM2X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png"
   },
