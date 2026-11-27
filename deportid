@@ -225,7 +225,7 @@
     "imagen": "http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s15377_dark_360w_270h.png"
   },
 {
-    "id": "tudn",
+    "id": "tudn_usa",
     "nombre": "tudn",
     "imagen": "http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s75176_dark_360w_270h.png"
   }
