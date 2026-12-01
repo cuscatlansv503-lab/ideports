@@ -213,5 +213,97 @@
     "id": "tudnmx",
     "nombre": "TUDN México",
     "imagen": ""
+  },
+
+  {
+    "id": "canal5mx",
+    "nombre": "Canal 5",
+    "imagen": "https://assetshuluimcom-a.akamaihd.net/h3o/landing/networks/wall/canal5mx-network-logo.png"
+  },
+  {
+    "id": "canal9mx",
+    "nombre": "Canal 9",
+    "imagen": "https://assetshuluimcom-a.akamaihd.net/h3o/landing/networks/wall/canal9mx-network-logo.png"
+  },
+  {
+    "id": "azteca7",
+    "nombre": "Azteca 7",
+    "imagen": "https://assetshuluimcom-a.akamaihd.net/h3o/landing/networks/wall/azteca7-network-logo.png"
+  },
+  {
+    "id": "fox_deportes_usa",
+    "nombre": "FOX Deportes",
+    "imagen": "https://assetshuluimcom-a.akamaihd.net/h3o/landing/networks/wall/fox_deportes_usa-network-logo.png"
+  },
+  {
+    "id": "espndeportes",
+    "nombre": "ESPN Deportes",
+    "imagen": "https://assetshuluimcom-a.akamaihd.net/h3o/landing/networks/wall/espndeportes-network-logo.png"
+  },
+  {
+    "id": "tudn_usa",
+    "nombre": "TUDN USA",
+    "imagen": "https://assetshuluimcom-a.akamaihd.net/h3o/landing/networks/wall/tudn_usa-network-logo.png"
+  },
+  {
+    "id": "f1usa",
+    "nombre": "FS1",
+    "imagen": "https://assetshuluimcom-a.akamaihd.net/h3o/landing/networks/wall/f1usa-network-logo.png"
+  },
+  {
+    "id": "f2usa",
+    "nombre": "FS2",
+    "imagen": "https://assetshuluimcom-a.akamaihd.net/h3o/landing/networks/wall/f2usa-network-logo.png"
+  },
+  {
+    "id": "telemundo",
+    "nombre": "Telemundo",
+    "imagen": "https://assetshuluimcom-a.akamaihd.net/h3o/landing/networks/wall/telemundo-network-logo.png"
+  },
+  {
+    "id": "universo",
+    "nombre": "Universo",
+    "imagen": "https://assetshuluimcom-a.akamaihd.net/h3o/landing/networks/wall/universo-network-logo.png"
+  },
+  {
+    "id": "mlaliga",
+    "nombre": "Movistar LaLiga",
+    "imagen": "https://assetshuluimcom-a.akamaihd.net/h3o/landing/networks/wall/mlaliga-network-logo.png"
+  },
+  {
+    "id": "daznlaliga",
+    "nombre": "DAZN LaLiga",
+    "imagen": "https://assetshuluimcom-a.akamaihd.net/h3o/landing/networks/wall/daznlaliga-network-logo.png"
+  },
+  {
+    "id": "daznf1",
+    "nombre": "DAZN F1",
+    "imagen": "https://assetshuluimcom-a.akamaihd.net/h3o/landing/networks/wall/daznf1-network-logo.png"
+  },
+  {
+    "id": "laligahypermotion",
+    "nombre": "LaLiga Hypermotion",
+    "imagen": "https://assetshuluimcom-a.akamaihd.net/h3o/landing/networks/wall/laligahypermotion-network-logo.png"
+  },
+  {
+    "id": "mligacampeones",
+    "nombre": "Movistar Liga de Campeones",
+    "imagen": "https://assetshuluimcom-a.akamaihd.net/h3o/landing/networks/wall/mligacampeones-network-logo.png"
+  },
+  {
+    "id": "la1es",
+    "nombre": "La 1",
+    "imagen": "https://assetshuluimcom-a.akamaihd.net/h3o/landing/networks/wall/la1es-network-logo.png"
+  },
+  {
+    "id": "premier1uk",
+    "nombre": "Premier Sports 1",
+    "imagen": "https://assetshuluimcom-a.akamaihd.net/h3o/landing/networks/wall/premier1uk-network-logo.png"
+  },
+  {
+    "id": "premier2uk",
+    "nombre": "Premier Sports 2",
+    "imagen": "https://assetshuluimcom-a.akamaihd.net/h3o/landing/networks/wall/premier2uk-network-logo.png"
   }
+
 ]
