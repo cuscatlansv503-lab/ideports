@@ -84,11 +84,7 @@
     "nombre": "Liga 1 Max",
     "imagen": ""
   },
-  {
-    "id": "movistar",
-    "nombre": "Movistar",
-    "imagen": "http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s114665_dark_360w_270h.png"
-  },
+  
  {
     "id": "winsports",
     "nombre": "winsports",
