@@ -7,227 +7,211 @@
   {
     "id": "espn2",
     "nombre": "ESPN 2",
-    "imagen": "https://assetshuluimcom-a.akamaihd.net/h3o/landing/networks/wall/espn2-network-logo.svg"
+    "imagen": ""
   },
   {
     "id": "espn3",
     "nombre": "ESPN 3",
-    "imagen": "http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s73833_dark_360w_270h.png"
+    "imagen": ""
   },
   {
     "id": "espn4",
     "nombre": "ESPN 4",
-    "imagen": "http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s65930_dark_360w_270h.png"
+    "imagen": ""
   },
   {
     "id": "espn5",
     "nombre": "ESPN 5",
-    "imagen": "http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s86787_dark_360w_270h.png"
+    "imagen": ""
   },
   {
     "id": "espn6",
     "nombre": "ESPN 6",
-    "imagen": "http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s99633_dark_360w_270h.png"
+    "imagen": ""
   },
   {
     "id": "espn7",
     "nombre": "ESPN 7",
-    "imagen": "http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s91513_dark_360w_270h.png"
+    "imagen": ""
   },
   {
     "id": "dsports",
     "nombre": "DSports",
-    "imagen": "https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMTI0X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png"
+    "imagen": ""
   },
- {
+  {
     "id": "dsports2",
-    "nombre": "DSports2",
-    "imagen": "https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMTI4X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png"
+    "nombre": "DSports 2",
+    "imagen": ""
   },
   {
     "id": "dsportsplus",
     "nombre": "DSports Plus",
-    "imagen": "http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s107455_dark_360w_270h.png"
+    "imagen": ""
   },
   {
-    "id": "fox1ar",
-    "nombre": "Fox Sports",
-    "imagen": "https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMTc3X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png"
+    "id": "dsportspe",
+    "nombre": "DSports Perú",
+    "imagen": ""
   },
   {
-    "id": "fox2ar",
-    "nombre": "Fox Sports 2",
-    "imagen": "https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMzM1X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png"
+    "id": "l1max",
+    "nombre": "L1 Max",
+    "imagen": ""
   },
   {
-    "id": "fox3ar",
-    "nombre": "Fox Sports 3",
-    "imagen": "https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMzM2X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png"
+    "id": "liga1",
+    "nombre": "Liga 1",
+    "imagen": ""
   },
   {
-    "id": "tntsports",
-    "nombre": "TNT Sports",
-    "imagen": "https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/AR/603.png"
+    "id": "movistarpe",
+    "nombre": "Movistar Deportes",
+    "imagen": ""
+  },
+  {
+    "id": "americatv",
+    "nombre": "América TV",
+    "imagen": ""
+  },
+  {
+    "id": "espnar",
+    "nombre": "ESPN Argentina",
+    "imagen": ""
+  },
+  {
+    "id": "espn2ar",
+    "nombre": "ESPN 2 Argentina",
+    "imagen": ""
   },
   {
     "id": "espnpremium",
     "nombre": "ESPN Premium",
-    "imagen": "https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMTc5X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png"
+    "imagen": ""
+  },
+  {
+    "id": "tntsports",
+    "nombre": "TNT Sports",
+    "imagen": ""
   },
   {
     "id": "tycsports",
     "nombre": "TyC Sports",
-    "imagen": "http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16275_dark_360w_270h.png"
-  },
-  {
-    "id": "liga1max",
-    "nombre": "Liga 1 Max",
     "imagen": ""
   },
-  
- {
+  {
+    "id": "fox1ar",
+    "nombre": "FOX Sports",
+    "imagen": ""
+  },
+  {
+    "id": "fox2ar",
+    "nombre": "FOX Sports 2",
+    "imagen": ""
+  },
+  {
+    "id": "fox3ar",
+    "nombre": "FOX Sports 3",
+    "imagen": ""
+  },
+  {
+    "id": "dsportscl",
+    "nombre": "DSports Chile",
+    "imagen": ""
+  },
+  {
+    "id": "tntsportschile",
+    "nombre": "TNT Sports Chile",
+    "imagen": ""
+  },
+  {
+    "id": "dsportscol",
+    "nombre": "DSports Colombia",
+    "imagen": ""
+  },
+  {
+    "id": "winplus",
+    "nombre": "Win Sports +",
+    "imagen": ""
+  },
+  {
     "id": "winsports",
-    "nombre": "winsports",
-    "imagen": "http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s87031_dark_360w_270h.png"
+    "nombre": "Win Sports",
+    "imagen": ""
   },
   {
-    "id": "winsplus",
-    "nombre": "Win Sports Plus",
-    "imagen": "http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s112483_dark_360w_270h.png"
+    "id": "sporttvbr1",
+    "nombre": "SporTV 1",
+    "imagen": ""
   },
   {
-    "id": "foxsportsmx",
-    "nombre": "Fox Sports MX",
-    "imagen": "http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s41677_dark_360w_270h.png"
+    "id": "sporttvbr2",
+    "nombre": "SporTV 2",
+    "imagen": ""
+  },
+  {
+    "id": "sporttvbr3",
+    "nombre": "SporTV 3",
+    "imagen": ""
+  },
+  {
+    "id": "premiere1",
+    "nombre": "Premiere 1",
+    "imagen": ""
+  },
+  {
+    "id": "premiere2",
+    "nombre": "Premiere 2",
+    "imagen": ""
+  },
+  {
+    "id": "premiere3",
+    "nombre": "Premiere 3",
+    "imagen": ""
+  },
+  {
+    "id": "premiere4",
+    "nombre": "Premiere 4",
+    "imagen": ""
+  },
+  {
+    "id": "premiere5",
+    "nombre": "Premiere 5",
+    "imagen": ""
+  },
+  {
+    "id": "premiere6",
+    "nombre": "Premiere 6",
+    "imagen": ""
+  },
+  {
+    "id": "premiere7",
+    "nombre": "Premiere 7",
+    "imagen": ""
+  },
+  {
+    "id": "foxsports1mx",
+    "nombre": "Nacion Deportes México",
+    "imagen": ""
   },
   {
     "id": "foxsports2mx",
-    "nombre": "Fox Sports 2 MX",
-    "imagen": "http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s66365_dark_360w_270h.png"
+    "nombre": "Nacion Deportes 2 México",
+    "imagen": ""
   },
   {
     "id": "foxsports3mx",
-    "nombre": "Fox Sports 3 MX",
-    "imagen": "http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s105006_dark_360w_270h.png"
-  },
-  {
-    "id": "foxsportspremium",
-    "nombre": "Fox Sports Premium",
-    "imagen": "http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s123582_dark_360w_270h.png"
-  },
-  {
-    "id": "espnmx",
-    "nombre": "ESPN MX",
-    "imagen": "http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s17725_dark_360w_270h.png"
-  },
-  {
-    "id": "espn2mx",
-    "nombre": "ESPN 2 MX",
-    "imagen": "http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s88735_dark_360w_270h.png"
-  },
-  {
-    "id": "espn3mx",
-    "nombre": "ESPN 3 MX",
-    "imagen": "http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s73833_dark_360w_270h.png"
-  },
-  {
-    "id": "espn4mx",
-    "nombre": "ESPN 4 MX",
-    "imagen": "http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s65930_dark_360w_270h.png"
-  },
-  {
-    "id": "azteca7",
-    "nombre": "Azteca 7",
-    "imagen": "http://x.playerlatino.live/azteca7.png"
-  },
-  {
-    "id": "canal5",
-    "nombre": "Canal 5",
-    "imagen": "https://cdn.mitvstatic.com/channels/mx_xh-gc-canal-5-hd_m.png"
-  },
-  {
-    "id": "tvc_deportes",
-    "nombre": "TVC Deportes",
-    "imagen": "http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s57580_dark_360w_270h.png"
-  },
-  {
-    "id": "azteca_deportes",
-    "nombre": "Azteca Deportes",
-    "imagen": "http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s141773_dark_360w_270h.png"
-  },
-  {
-    "id": "hisports",
-    "nombre": "Hi Sports",
-    "imagen": "http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s144778_dark_360w_270h.png"
-  },
-  {
-    "id": "espndeportes",
-    "nombre": "ESPN Deportes",
-    "imagen": "https://assetshuluimcom-a.akamaihd.net/h3o/landing/networks/wall/espn-deportes-network-logo.png"
-  },
-  {
-    "id": "beinsport_xtra_espanol",
-    "nombre": "beIN Sports Xtra Español",
-    "imagen": "http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s76950_dark_360w_270h.png"
-  },
-  {
-    "id": "usanetwork",
-    "nombre": "USA Network",
-    "imagen": "https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMjYzX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png"
-  },
-  {
-    "id": "espndeportes",
-    "nombre": "espndeportes",
-    "imagen": "https://m3ukodi.com/site/logos_searchs/logo_serve.php?id=5771"
-  },
-  {
-    "id": "telemundo",
-    "nombre": "telemundo",
-    "imagen": "https://m3ukodi.com/site/logos_searchs/logo_serve.php?id=92"
-  },
-  {
-    "id": "universo",
-    "nombre": "universo",
-    "imagen": "https://m3ukodi.com/site/logos_searchs/logo_serve.php?id=3108"
-  },
-  {
-    "id": "laligatvbar",
-    "nombre": "LaLiga TV Bar",
-    "imagen": "https://www.movistarplus.es/recorte/m-NEO/canal/LIGBAR.png"
-  },
-  {
-    "id": "espn1_nl",
-    "nombre": "ESPN 1 NL",
-    "imagen": "https://netplay.sv/img/multimedia/live/canales/canal-23.png"
-  },
-  {
-    "id": "espn2_nl",
-    "nombre": "ESPN 2 NL",
-    "imagen": "https://netplay.sv/img/multimedia/live/canales/canal-24.png"
-  },
-  {
-    "id": "espn3_nl",
-    "nombre": "ESPN 3 NL",
-    "imagen": "https://netplay.sv/img/multimedia/live/canales/canal-138.png"
-  },
-{
-    "id": "ecdf_ligapro",
-    "nombre": "ecdf",
+    "nombre": "Nacion Deportes 3 México",
     "imagen": ""
   },
-{
-    "id": "foxdeportes",
-    "nombre": "foxdeportes",
-    "imagen": "http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s15377_dark_360w_270h.png"
+  {
+    "id": "foxspremiunmx",
+    "nombre": "Nacion Deportes Premium",
+    "imagen": ""
   },
-{
-    "id": "tudn_usa",
-    "nombre": "tudn",
-    "imagen": "http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s75176_dark_360w_270h.png"
-  },
-{
+  {
     "id": "tudnmx",
-    "nombre": "tudn",
-    "imagen": "http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s75176_dark_360w_270h.png"
+    "nombre": "TUDN México",
+    "imagen": ""
   }
 ]
